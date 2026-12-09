@@ -1,2 +1,2 @@
 # subnet-calculator
-A very simply subnet calculator written in Python. 
+A very simple subnet calculator written in Python. 
